@@ -1,0 +1,21 @@
+product_id,product_name,category,brand,unit_price
+1,iPhone 16,Smartphones,Apple,79999
+2,iPhone 16 Plus,Smartphones,Apple,89999
+3,iPhone 16 Pro,Smartphones,Apple,119999
+4,Galaxy S25,Smartphones,Samsung,74999
+5,Galaxy S25+,Smartphones,Samsung,89999
+6,Galaxy S25 Ultra,Smartphones,Samsung,124999
+7,OnePlus 13,Smartphones,OnePlus,69999
+8,OnePlus Nord 5,Smartphones,OnePlus,32999
+9,MacBook Air M4,Laptops,Apple,114999
+10,MacBook Pro M4,Laptops,Apple,169999
+11,Inspiron 15,Laptops,Dell,64999
+12,XPS 13,Laptops,Dell,139999
+13,ThinkPad X1,Laptops,Lenovo,129999
+14,IdeaPad Slim 5,Laptops,Lenovo,68999
+15,WH-1000XM6,Headphones,Sony,29999
+16,AirPods Pro 2,Headphones,Apple,24999
+17,Airdopes 311,Headphones,Boat,1999
+18,Apple Watch Series 10,Smart Watches,Apple,49999
+19,Galaxy Watch 7,Smart Watches,Samsung,32999
+20,Noise ColorFit Pro,Smart Watches,Noise,4999

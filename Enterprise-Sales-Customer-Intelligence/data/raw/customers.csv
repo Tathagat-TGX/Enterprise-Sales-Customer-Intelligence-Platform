@@ -1,0 +1,101 @@
+customer_id,customer_name,gender,age,city,state,country,signup_date
+1,Pallavi Grewal,Female,65,Jodhpur,Rajasthan,India,2023-04-07
+2,Teerth Shere,Male,25,Thiruvananthapuram,Kerala,India,2025-12-05
+3,Darika Wason,Female,43,Thiruvananthapuram,Kerala,India,2025-02-02
+4,Adya Roy,Female,18,Howrah,West Bengal,India,2022-03-19
+5,Anirudh Maharaj,Male,59,Jaipur,Rajasthan,India,2023-06-23
+6,Samar Murthy,Male,70,Ahmedabad,Gujarat,India,2022-07-07
+7,Wahab Mahal,Male,29,Kochi,Kerala,India,2023-05-07
+8,Nikita Vohra,Female,63,Amritsar,Punjab,India,2025-03-22
+9,Ladli Borah,Female,20,Hubli,Karnataka,India,2023-07-31
+10,Aarush Sahota,Male,56,Warangal,Telangana,India,2025-04-09
+11,Ekta Gulati,Female,18,Warangal,Telangana,India,2026-04-16
+12,Girik Pingle,Male,28,Madurai,Tamil Nadu,India,2023-01-26
+13,Yuvraj Chaudry,Male,55,Bengaluru,Karnataka,India,2025-04-02
+14,Gavin Gade,Male,38,Madurai,Tamil Nadu,India,2025-07-18
+15,Qarin Bakshi,Male,40,Ludhiana,Punjab,India,2024-06-30
+16,Gopal Basak,Male,18,Vadodara,Gujarat,India,2021-09-08
+17,Warinder Seshadri,Male,62,Hyderabad,Telangana,India,2026-03-08
+18,Rishi Sridhar,Male,45,Amritsar,Punjab,India,2022-07-29
+19,Chameli Majumdar,Female,24,Jodhpur,Rajasthan,India,2023-11-21
+20,Nathan Bava,Male,69,Ludhiana,Punjab,India,2022-03-17
+21,Dominic Srivastava,Male,33,Bengaluru,Karnataka,India,2022-01-04
+22,Irya Anand,Female,67,Warangal,Telangana,India,2023-05-04
+23,Lila Palla,Female,18,Kochi,Kerala,India,2023-03-16
+24,Warda Gola,Female,44,Nagpur,Maharashtra,India,2023-08-21
+25,Zaitra Guha,Female,29,Vadodara,Gujarat,India,2023-10-23
+26,Chandresh Som,Male,66,Ahmedabad,Gujarat,India,2024-02-22
+27,Balvan Kothari,Male,54,New Delhi,Delhi,India,2021-10-10
+28,Gunbir Bhatia,Male,61,Udaipur,Rajasthan,India,2025-03-18
+29,Gaurangi Sane,Female,61,Ludhiana,Punjab,India,2023-10-11
+30,Urvashi Shetty,Female,47,Ahmedabad,Gujarat,India,2024-07-05
+31,Ojasvi Seshadri,Female,68,Thiruvananthapuram,Kerala,India,2022-09-12
+32,Chaitaly Maharaj,Female,58,Jaipur,Rajasthan,India,2024-12-26
+33,Samarth Nagarajan,Male,23,Nagpur,Maharashtra,India,2025-12-01
+34,Rajata Sha,Female,22,Pune,Maharashtra,India,2025-01-03
+35,Chavvi Tiwari,Female,40,Chennai,Tamil Nadu,India,2022-05-20
+36,Odika Goyal,Female,66,Nagpur,Maharashtra,India,2023-10-04
+37,Akshay Arya,Male,27,Thiruvananthapuram,Kerala,India,2022-03-17
+38,Shaurya Rout,Male,68,Vadodara,Gujarat,India,2024-02-21
+39,Hemangini Kothari,Female,56,Nashik,Maharashtra,India,2025-03-10
+40,Anya Bora,Female,24,New Delhi,Delhi,India,2025-08-11
+41,Hemani Sandhu,Female,59,Kochi,Kerala,India,2023-01-03
+42,Guneet Swamy,Male,23,New Delhi,Delhi,India,2021-09-15
+43,Dalbir Bansal,Male,58,Mysuru,Karnataka,India,2023-04-04
+44,Amruta Nagy,Female,48,Kochi,Kerala,India,2025-08-18
+45,Elijah Kala,Male,25,Howrah,West Bengal,India,2025-06-11
+46,Samarth Shetty,Male,51,Thiruvananthapuram,Kerala,India,2023-07-21
+47,Arya Vohra,Female,57,Jaipur,Rajasthan,India,2026-04-20
+48,Pahal Sethi,Female,50,Amritsar,Punjab,India,2024-06-07
+49,Siya Venkatesh,Female,40,Madurai,Tamil Nadu,India,2024-04-27
+50,Urishilla Dalal,Female,66,Jodhpur,Rajasthan,India,2023-12-11
+51,Aishani Nagy,Female,38,Howrah,West Bengal,India,2025-03-13
+52,Yadavi Shroff,Female,51,Ludhiana,Punjab,India,2024-05-11
+53,Harshil Modi,Male,45,Jaipur,Rajasthan,India,2023-01-11
+54,Chakrika Parmar,Female,45,Ahmedabad,Gujarat,India,2022-05-16
+55,Krish Ramachandran,Male,41,Kochi,Kerala,India,2024-03-06
+56,Rohan Jani,Male,40,Kochi,Kerala,India,2022-09-12
+57,Vasatika Reddy,Female,19,Amritsar,Punjab,India,2023-04-11
+58,Gaurangi Naidu,Female,62,Udaipur,Rajasthan,India,2026-03-12
+59,Aryan Choudhury,Male,27,Surat,Gujarat,India,2025-10-15
+60,Urishilla Saha,Female,23,Madurai,Tamil Nadu,India,2023-08-15
+61,Chaitanya Prakash,Male,41,Nagpur,Maharashtra,India,2023-12-28
+62,Vasatika Mane,Female,55,Bengaluru,Karnataka,India,2026-05-27
+63,Januja Shan,Female,44,Amritsar,Punjab,India,2023-11-27
+64,Sara Bhatt,Female,63,Vadodara,Gujarat,India,2025-05-24
+65,Kevin Om,Male,19,Howrah,West Bengal,India,2023-03-25
+66,Chameli Oak,Female,31,Hubli,Karnataka,India,2024-12-17
+67,Mekhala Rai,Female,20,Bengaluru,Karnataka,India,2022-06-04
+68,Hitesh Dash,Male,64,Ahmedabad,Gujarat,India,2025-04-07
+69,Yug Rajagopal,Male,40,New Delhi,Delhi,India,2026-02-10
+70,Udarsh Cheema,Male,51,Kolkata,West Bengal,India,2026-02-19
+71,Pooja Kalita,Female,33,Jaipur,Rajasthan,India,2026-04-28
+72,Advaith Kuruvilla,Male,33,New Delhi,Delhi,India,2025-02-15
+73,Sara Ganesan,Female,61,Hyderabad,Telangana,India,2024-06-14
+74,Yasti Mani,Female,55,Thiruvananthapuram,Kerala,India,2025-10-24
+75,Hemangini Dugar,Female,36,New Delhi,Delhi,India,2023-04-21
+76,Rachit Garde,Male,59,New Delhi,Delhi,India,2023-05-24
+77,Simon Raman,Male,46,Jodhpur,Rajasthan,India,2024-09-17
+78,Aarna Buch,Female,54,Udaipur,Rajasthan,India,2024-10-15
+79,Zinal Sen,Female,18,Howrah,West Bengal,India,2022-10-29
+80,Gaurav Toor,Male,28,Surat,Gujarat,India,2023-12-28
+81,Henry Dutta,Male,69,Udaipur,Rajasthan,India,2022-09-20
+82,Meghana Chander,Female,49,New Delhi,Delhi,India,2021-11-22
+83,Gopal Ravel,Male,21,Udaipur,Rajasthan,India,2025-11-10
+84,Widisha Badami,Female,25,New Delhi,Delhi,India,2025-08-25
+85,Waida Srinivasan,Female,31,Warangal,Telangana,India,2021-09-17
+86,Victor Bal,Male,66,New Delhi,Delhi,India,2026-06-08
+87,Ekavir Jha,Male,66,Jodhpur,Rajasthan,India,2025-03-11
+88,Dayita Sathe,Female,48,Warangal,Telangana,India,2022-05-31
+89,Ridhi Balakrishnan,Female,67,Amritsar,Punjab,India,2024-02-22
+90,Yutika Kuruvilla,Female,38,Kochi,Kerala,India,2025-04-19
+91,Nandini Gour,Female,31,Warangal,Telangana,India,2025-09-12
+92,Umang Chand,Male,36,Mumbai,Maharashtra,India,2025-09-23
+93,Falak Chawla,Female,64,Kolkata,West Bengal,India,2023-07-28
+94,Yashica Mohanty,Female,23,New Delhi,Delhi,India,2022-04-25
+95,Balveer Ahuja,Male,33,Madurai,Tamil Nadu,India,2024-03-11
+96,Edhitha More,Female,28,Chennai,Tamil Nadu,India,2022-04-18
+97,Gagan Patla,Male,57,New Delhi,Delhi,India,2023-05-04
+98,Shivansh Badami,Male,48,Kochi,Kerala,India,2023-02-09
+99,Bhavika Seth,Female,50,Mangaluru,Karnataka,India,2023-07-08
+100,Faqid Prabhu,Male,58,New Delhi,Delhi,India,2021-09-27

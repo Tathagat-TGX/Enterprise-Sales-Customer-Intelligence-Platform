@@ -1,0 +1,201 @@
+employee_id,employee_name,gender,department,designation,salary,city,state,joining_date
+1,Urvashi Nayar,Female,IT,Engineering Manager,121724,Kochi,Kerala,2025-05-18
+2,Chakradhar Mangal,Male,Marketing,Executive,35099,Bengaluru,Karnataka,2017-09-15
+3,Gautami Dhar,Female,Finance,Senior Executive,62771,Chennai,Tamil Nadu,2020-06-01
+4,Arya Master,Female,Business Intelligence,Senior Data Analyst,99693,Ludhiana,Punjab,2017-10-01
+5,Jagat Batra,Male,Business Intelligence,Senior Data Analyst,81110,Hyderabad,Telangana,2021-01-24
+6,Lohit Konda,Male,Business Intelligence,Analytics Manager,130017,Nashik,Maharashtra,2025-06-12
+7,Daksha Khanna,Female,Business Intelligence,Data Analyst,46710,Surat,Gujarat,2025-08-04
+8,Ranbir Nair,Male,IT,Software Engineer,68942,Thiruvananthapuram,Kerala,2019-04-29
+9,Pushti Ghose,Female,Marketing,Executive,44382,New Delhi,Delhi,2023-06-15
+10,Osha Wason,Female,Finance,Senior Executive,72805,New Delhi,Delhi,2019-11-15
+11,Nachiket Bora,Male,Human Resources,Manager,114181,Madurai,Tamil Nadu,2022-01-04
+12,Nirja Doshi,Female,Marketing,Manager,97523,Thiruvananthapuram,Kerala,2023-11-12
+13,Nidhi Sarraf,Female,Human Resources,Manager,92999,Hubli,Karnataka,2019-05-13
+14,Yashvi Dugal,Female,Business Intelligence,Data Analyst,45667,Ahmedabad,Gujarat,2021-05-06
+15,Karan Wason,Male,Sales,Team Lead,72182,Vadodara,Gujarat,2018-07-18
+16,Lakshit Ganesh,Male,Marketing,Senior Executive,56721,Hyderabad,Telangana,2020-05-17
+17,Bimala Sehgal,Female,Business Intelligence,Data Analyst,45823,Nagpur,Maharashtra,2020-03-15
+18,Dominic Chakrabarti,Male,Finance,Manager,103160,Chennai,Tamil Nadu,2017-12-31
+19,Lipika Tata,Female,Human Resources,Executive,36733,Amritsar,Punjab,2024-09-12
+20,Abdul Wali,Male,IT,Senior Software Engineer,117959,Warangal,Telangana,2026-04-17
+21,Jairaj Naik,Male,Marketing,Executive,47638,Chennai,Tamil Nadu,2024-10-04
+22,Yahvi Dutt,Female,Human Resources,Executive,47938,Jodhpur,Rajasthan,2016-09-21
+23,Vihaan Bahl,Male,Operations,Senior Executive,59661,Vadodara,Gujarat,2020-12-28
+24,Nisha Kala,Female,Business Intelligence,Senior Data Analyst,91124,Hyderabad,Telangana,2023-07-28
+25,Deepa Kannan,Female,Human Resources,Manager,85744,New Delhi,Delhi,2018-07-14
+26,Ryan Ramanathan,Male,Operations,Manager,116921,Ahmedabad,Gujarat,2024-03-14
+27,Oni Sem,Female,IT,Senior Software Engineer,85569,Pune,Maharashtra,2017-09-24
+28,Amaira Shankar,Female,Human Resources,Manager,83943,Udaipur,Rajasthan,2018-11-29
+29,Advika Prasad,Female,Human Resources,Manager,106577,Mumbai,Maharashtra,2024-05-17
+30,Ira Raju,Female,Business Intelligence,Data Analyst,64763,New Delhi,Delhi,2019-03-23
+31,Parth Malhotra,Male,Business Intelligence,Analytics Manager,100368,Thiruvananthapuram,Kerala,2023-12-28
+32,Owen Jaggi,Male,Marketing,Executive,40408,Jaipur,Rajasthan,2019-09-19
+33,Ijaya Thakkar,Female,Business Intelligence,Senior Data Analyst,85908,Nagpur,Maharashtra,2023-10-17
+34,Rayaan Wadhwa,Male,Marketing,Manager,114650,Kochi,Kerala,2023-10-14
+35,Dalbir Soman,Male,Finance,Executive,49981,Udaipur,Rajasthan,2017-08-01
+36,Ronith Andra,Male,IT,Engineering Manager,174330,Jodhpur,Rajasthan,2018-12-23
+37,Gaurangi Shanker,Female,Operations,Executive,41789,Thiruvananthapuram,Kerala,2025-04-04
+38,Amruta Goda,Female,Human Resources,Executive,36832,Mumbai,Maharashtra,2016-09-27
+39,Hritik Chacko,Male,Finance,Executive,42896,Jodhpur,Rajasthan,2024-03-26
+40,Ekavir Rana,Male,IT,Senior Software Engineer,111002,Vadodara,Gujarat,2018-01-27
+41,Neha Nayar,Female,Business Intelligence,Data Analyst,59283,Warangal,Telangana,2025-03-21
+42,Vyanjana Bhandari,Female,Operations,Executive,35923,Ahmedabad,Gujarat,2021-12-07
+43,Kavya Behl,Female,Business Intelligence,Analytics Manager,134227,Madurai,Tamil Nadu,2021-01-27
+44,Kabir Karpe,Male,IT,Engineering Manager,132543,Warangal,Telangana,2020-12-10
+45,Christopher Singhal,Male,IT,Senior Software Engineer,94893,New Delhi,Delhi,2024-04-11
+46,Aadhya Sarkar,Female,Marketing,Executive,35283,Kolkata,West Bengal,2025-07-29
+47,Frederick Radhakrishnan,Male,IT,Software Engineer,64051,Kolkata,West Bengal,2021-11-07
+48,Vansha Nagar,Female,Human Resources,Manager,113790,Ahmedabad,Gujarat,2023-03-06
+49,Megha Chakraborty,Female,Marketing,Executive,45826,Udaipur,Rajasthan,2017-11-04
+50,Ekaraj Sachar,Male,Business Intelligence,Senior Data Analyst,96250,Mysuru,Karnataka,2024-11-09
+51,Dakshesh Kapadia,Male,IT,Software Engineer,78882,Jodhpur,Rajasthan,2024-09-19
+52,Balvan Kara,Male,Human Resources,Manager,80418,Warangal,Telangana,2016-07-13
+53,Neel Dass,Male,Sales,Executive,41154,Mangaluru,Karnataka,2025-01-23
+54,Pahal Hayer,Female,Human Resources,Manager,87101,Mysuru,Karnataka,2026-03-29
+55,Zilmil Tata,Female,Finance,Senior Executive,55055,Ludhiana,Punjab,2019-08-21
+56,Jeremiah Dash,Male,Operations,Executive,47903,New Delhi,Delhi,2017-10-26
+57,Sai Ahuja,Male,Human Resources,Executive,37677,Jodhpur,Rajasthan,2023-06-15
+58,Aachal Oommen,Female,Business Intelligence,Senior Data Analyst,83324,Surat,Gujarat,2016-11-24
+59,Faraj Arya,Male,Finance,Executive,45593,Thiruvananthapuram,Kerala,2026-06-25
+60,Vyanjana Goswami,Female,Operations,Executive,46440,Thiruvananthapuram,Kerala,2023-07-15
+61,Neha Pall,Female,Marketing,Manager,83243,Mangaluru,Karnataka,2020-10-20
+62,Imaran Kakar,Male,Finance,Senior Executive,67598,Nashik,Maharashtra,2022-05-30
+63,Edhitha Kohli,Female,IT,Senior Software Engineer,81598,Surat,Gujarat,2018-08-08
+64,Amara Bajaj,Female,Operations,Senior Executive,60446,Warangal,Telangana,2024-12-11
+65,Shivansh Deshpande,Male,Business Intelligence,Senior Data Analyst,73354,Hubli,Karnataka,2023-12-07
+66,Janaki More,Female,Finance,Manager,117612,Surat,Gujarat,2017-02-07
+67,Darsh Madan,Male,Marketing,Senior Executive,60956,Pune,Maharashtra,2020-04-02
+68,Jackson Oommen,Male,Marketing,Manager,95895,Jodhpur,Rajasthan,2024-10-09
+69,Watika Upadhyay,Female,Operations,Manager,93528,Kochi,Kerala,2025-10-07
+70,Rayaan Chandran,Male,Human Resources,Manager,105026,Jodhpur,Rajasthan,2020-08-24
+71,Akshay Kar,Male,Operations,Manager,115441,Kolkata,West Bengal,2017-09-19
+72,Eta Lal,Female,Human Resources,Executive,34848,Ludhiana,Punjab,2021-09-23
+73,Jagrati Kar,Female,Business Intelligence,Data Analyst,66265,Warangal,Telangana,2025-10-20
+74,Mohini Choudhury,Female,IT,Senior Software Engineer,90965,Amritsar,Punjab,2024-04-09
+75,Zayan Kannan,Male,Human Resources,Executive,47403,New Delhi,Delhi,2020-07-30
+76,Oscar Rajan,Male,Business Intelligence,Senior Data Analyst,99709,Udaipur,Rajasthan,2023-04-02
+77,Zaitra Sarma,Female,Human Resources,Manager,94943,Coimbatore,Tamil Nadu,2022-03-31
+78,Bimala Goda,Female,Business Intelligence,Data Analyst,61316,Jaipur,Rajasthan,2017-05-27
+79,Amara Murthy,Female,Business Intelligence,Analytics Manager,123378,Thiruvananthapuram,Kerala,2024-07-02
+80,Nachiket Devan,Male,Sales,Executive,47779,Pune,Maharashtra,2017-07-08
+81,Ansh Gera,Male,Operations,Manager,91809,Hyderabad,Telangana,2025-08-01
+82,Vaishnavi Murthy,Female,Business Intelligence,Senior Data Analyst,79785,Thiruvananthapuram,Kerala,2023-05-22
+83,Ekta Oak,Female,Sales,Executive,47780,Nashik,Maharashtra,2026-01-16
+84,Anusha Johal,Female,Business Intelligence,Senior Data Analyst,86118,Vadodara,Gujarat,2017-05-11
+85,Gaurang Sinha,Male,Sales,Manager,106230,Pune,Maharashtra,2024-05-03
+86,Harita Swamy,Female,Sales,Intern,16253,New Delhi,Delhi,2021-07-24
+87,Zayyan Gala,Male,Marketing,Executive,39198,Ahmedabad,Gujarat,2026-06-28
+88,Zashil Vasa,Male,Marketing,Manager,96487,New Delhi,Delhi,2023-11-30
+89,Rushil Anand,Male,Marketing,Manager,109259,Warangal,Telangana,2023-01-07
+90,Yashica Brahmbhatt,Female,Marketing,Manager,101237,Howrah,West Bengal,2019-12-11
+91,Darsh Shetty,Male,Human Resources,Manager,107433,Coimbatore,Tamil Nadu,2021-08-30
+92,Ekbal Bajaj,Male,Sales,Team Lead,77081,Ludhiana,Punjab,2018-08-28
+93,Warjas Shere,Male,Sales,Intern,20847,Nagpur,Maharashtra,2021-01-13
+94,Mugdha Chakraborty,Female,Sales,Senior Executive,60241,Amritsar,Punjab,2018-10-22
+95,Om Handa,Male,Operations,Senior Executive,57731,Nagpur,Maharashtra,2023-11-18
+96,Aarna Varma,Female,Business Intelligence,Data Analyst,61510,Ludhiana,Punjab,2016-09-20
+97,Peter Dhawan,Male,Operations,Senior Executive,71851,Hyderabad,Telangana,2025-11-13
+98,Aarini Samra,Female,Human Resources,Executive,44096,Howrah,West Bengal,2018-10-04
+99,Faris Chadha,Male,Human Resources,Manager,94689,Surat,Gujarat,2018-01-14
+100,Libni Varma,Female,Operations,Senior Executive,73035,Vadodara,Gujarat,2019-06-11
+101,Aishani Saini,Female,Finance,Executive,39122,New Delhi,Delhi,2022-05-09
+102,Victor Bajwa,Male,Sales,Manager,125181,Udaipur,Rajasthan,2019-04-05
+103,Charan Saini,Male,Operations,Manager,92645,Mangaluru,Karnataka,2018-05-29
+104,Mahika Chand,Female,Marketing,Manager,92901,Hyderabad,Telangana,2018-10-25
+105,Jatin Jha,Male,Human Resources,Manager,119959,Coimbatore,Tamil Nadu,2026-06-30
+106,Nikita Khalsa,Female,Human Resources,Manager,84689,Thiruvananthapuram,Kerala,2022-12-12
+107,Vanya Bains,Female,Marketing,Manager,117153,Thiruvananthapuram,Kerala,2025-09-13
+108,Agastya Atwal,Male,Marketing,Senior Executive,53603,Mangaluru,Karnataka,2021-12-05
+109,Vedika Chahal,Female,Operations,Manager,101831,Vadodara,Gujarat,2018-02-09
+110,Dhruv Lata,Male,Finance,Executive,50168,Warangal,Telangana,2021-10-21
+111,Siya Chana,Female,Human Resources,Executive,35922,Amritsar,Punjab,2023-02-09
+112,Aarna Wadhwa,Female,Operations,Executive,54746,Ludhiana,Punjab,2016-07-13
+113,Vihaan Mishra,Male,Marketing,Manager,82242,Thiruvananthapuram,Kerala,2024-03-01
+114,Tanay Bandi,Male,Human Resources,Manager,100336,New Delhi,Delhi,2016-10-16
+115,Warjas Krishnamurthy,Male,Sales,Manager,99547,Madurai,Tamil Nadu,2026-03-15
+116,Jalsa Oommen,Female,Human Resources,Executive,48012,Kolkata,West Bengal,2020-10-19
+117,Rishi Sen,Male,Operations,Executive,50244,Amritsar,Punjab,2024-02-25
+118,Bhavna Suri,Female,IT,Senior Software Engineer,100903,Kochi,Kerala,2018-06-22
+119,Kritika Ahluwalia,Female,Finance,Senior Executive,67498,Bengaluru,Karnataka,2020-09-18
+120,Bhanumati Luthra,Female,Human Resources,Executive,37229,Bengaluru,Karnataka,2022-12-16
+121,Arjun Kara,Male,Sales,Executive,41701,Vadodara,Gujarat,2025-08-12
+122,Zashil Deshpande,Male,Operations,Executive,40194,Ahmedabad,Gujarat,2022-10-25
+123,Mason Mammen,Male,Marketing,Senior Executive,62228,Thiruvananthapuram,Kerala,2019-08-24
+124,Noah Chacko,Male,Marketing,Senior Executive,64747,Ahmedabad,Gujarat,2022-11-14
+125,Indira Ghosh,Female,Marketing,Senior Executive,53467,Hubli,Karnataka,2020-09-20
+126,Yashica Nath,Female,Marketing,Manager,88394,New Delhi,Delhi,2022-10-15
+127,Neel Varma,Male,Finance,Senior Executive,69383,Jaipur,Rajasthan,2019-07-14
+128,Ira Brahmbhatt,Female,Human Resources,Executive,44524,Howrah,West Bengal,2022-12-19
+129,Lohit Kapoor,Male,Sales,Senior Executive,67296,Howrah,West Bengal,2023-08-29
+130,Leela Pandit,Female,Business Intelligence,Analytics Manager,145192,Kochi,Kerala,2021-04-03
+131,Zarna Koshy,Female,Marketing,Executive,49847,Coimbatore,Tamil Nadu,2021-03-24
+132,Luke Pandey,Male,Marketing,Senior Executive,50900,Nashik,Maharashtra,2024-04-16
+133,Yashawini Chaudry,Female,Finance,Executive,44282,Mysuru,Karnataka,2018-02-12
+134,Liam Iyer,Male,Operations,Executive,35517,Kochi,Kerala,2021-03-22
+135,Isaac Luthra,Male,Finance,Executive,51306,Madurai,Tamil Nadu,2021-01-30
+136,Anvi Ramachandran,Female,Business Intelligence,Senior Data Analyst,73864,Nashik,Maharashtra,2018-12-22
+137,William Thaker,Male,Operations,Senior Executive,72113,New Delhi,Delhi,2016-10-27
+138,Abhimanyu Kata,Male,Human Resources,Manager,114747,Thiruvananthapuram,Kerala,2017-11-22
+139,Anthony Acharya,Male,Operations,Manager,98932,Bengaluru,Karnataka,2019-11-21
+140,Krishna Deo,Female,Finance,Executive,42909,Jaipur,Rajasthan,2023-05-20
+141,Ati Sen,Female,Business Intelligence,Data Analyst,60060,Jaipur,Rajasthan,2019-05-12
+142,Aahana Randhawa,Female,IT,Senior Software Engineer,110075,Vadodara,Gujarat,2020-03-09
+143,Keya Kari,Female,Finance,Executive,49220,Bengaluru,Karnataka,2019-08-09
+144,Daksh Varughese,Male,Business Intelligence,Data Analyst,52167,Kochi,Kerala,2022-03-06
+145,Chakradhar Grewal,Male,Operations,Senior Executive,61381,Kolkata,West Bengal,2018-06-03
+146,Ekanta Lata,Female,Marketing,Senior Executive,64390,Surat,Gujarat,2021-04-11
+147,Saumya Pandya,Female,Human Resources,Executive,30467,Udaipur,Rajasthan,2017-03-23
+148,Kritika Pall,Female,Human Resources,Manager,92425,Surat,Gujarat,2016-09-02
+149,Saksham Pathak,Male,IT,Engineering Manager,149371,Kolkata,West Bengal,2020-03-10
+150,Oscar Doshi,Male,Sales,Team Lead,89572,Hubli,Karnataka,2021-10-07
+151,Simon Kannan,Male,Finance,Executive,50960,Udaipur,Rajasthan,2025-09-24
+152,Jai Narayan,Male,Business Intelligence,Analytics Manager,121039,Ludhiana,Punjab,2025-04-20
+153,Samar Dora,Male,Marketing,Senior Executive,69026,New Delhi,Delhi,2026-04-13
+154,Alka Bora,Female,Marketing,Executive,43489,Mangaluru,Karnataka,2025-07-19
+155,Vrinda Oak,Female,Finance,Manager,109750,Ludhiana,Punjab,2020-06-25
+156,Rayaan Oommen,Male,IT,Software Engineer,50967,Howrah,West Bengal,2018-01-11
+157,Vasatika Kibe,Female,Marketing,Executive,37508,Mysuru,Karnataka,2024-06-16
+158,Ridhi Rajagopal,Female,Sales,Team Lead,89533,Surat,Gujarat,2021-08-08
+159,Vihaan Bhasin,Male,Human Resources,Manager,102772,Pune,Maharashtra,2021-09-08
+160,Tanveer Bhalla,Male,Business Intelligence,Analytics Manager,117128,New Delhi,Delhi,2018-04-11
+161,Edhitha Roy,Female,Operations,Executive,53792,Thiruvananthapuram,Kerala,2017-07-25
+162,Advika Kuruvilla,Female,Finance,Senior Executive,73388,Ludhiana,Punjab,2025-12-12
+163,Frederick Pandey,Male,Human Resources,Executive,48806,Nashik,Maharashtra,2017-02-21
+164,Devansh Patla,Male,Human Resources,Manager,104539,Thiruvananthapuram,Kerala,2024-05-30
+165,Yutika Tiwari,Female,Sales,Intern,16775,Mumbai,Maharashtra,2021-09-05
+166,Aarna Pandit,Female,Marketing,Manager,86388,Jodhpur,Rajasthan,2019-10-17
+167,Yashasvi Majumdar,Female,Operations,Senior Executive,62463,Warangal,Telangana,2024-11-26
+168,Aarini Sen,Female,IT,Senior Software Engineer,109121,Jodhpur,Rajasthan,2025-12-21
+169,Janani Natarajan,Female,Marketing,Manager,112707,Ahmedabad,Gujarat,2018-09-04
+170,Reyansh Devi,Male,Sales,Intern,23641,Chennai,Tamil Nadu,2018-01-22
+171,Liam Behl,Male,Human Resources,Executive,47518,Ahmedabad,Gujarat,2017-05-24
+172,Kai Chaudhary,Male,Sales,Senior Executive,52403,Bengaluru,Karnataka,2024-10-06
+173,Aryan Maharaj,Male,Business Intelligence,Senior Data Analyst,80397,Mumbai,Maharashtra,2023-04-29
+174,Advik Wason,Male,Finance,Executive,45808,New Delhi,Delhi,2020-08-29
+175,Rachana Kata,Female,Finance,Senior Executive,67441,Howrah,West Bengal,2026-05-01
+176,Charan Sahni,Male,Marketing,Senior Executive,65795,New Delhi,Delhi,2022-12-01
+177,Ekiya Balakrishnan,Female,Finance,Executive,45553,Kochi,Kerala,2022-09-03
+178,Rohan Majumdar,Male,IT,Engineering Manager,150774,Ludhiana,Punjab,2023-02-20
+179,Laban Hayer,Male,Finance,Manager,100852,Amritsar,Punjab,2019-02-14
+180,Amruta Gokhale,Female,Business Intelligence,Senior Data Analyst,97776,Pune,Maharashtra,2017-09-12
+181,Luke Kalla,Male,Business Intelligence,Data Analyst,58845,Pune,Maharashtra,2019-11-09
+182,Anmol Desai,Male,Business Intelligence,Senior Data Analyst,78332,Mysuru,Karnataka,2017-04-01
+183,Maanas Sarin,Male,Human Resources,Executive,37723,Surat,Gujarat,2024-04-12
+184,Arunima Oak,Female,Marketing,Senior Executive,56742,Nashik,Maharashtra,2017-01-04
+185,Jason Mutti,Male,Business Intelligence,Data Analyst,68326,Kochi,Kerala,2021-05-04
+186,Theodore Deshpande,Male,IT,Engineering Manager,138569,Kochi,Kerala,2017-06-20
+187,Qasim Borra,Male,Finance,Executive,38356,Warangal,Telangana,2019-07-16
+188,Harini Sharma,Female,Finance,Executive,41825,Warangal,Telangana,2025-02-26
+189,Zaid Sami,Male,IT,Senior Software Engineer,84307,Jaipur,Rajasthan,2025-01-17
+190,Aarna Singhal,Female,Operations,Manager,105377,New Delhi,Delhi,2018-05-30
+191,Jack Chander,Male,Operations,Manager,101907,Warangal,Telangana,2021-11-10
+192,Tristan Kadakia,Male,Human Resources,Manager,112468,Howrah,West Bengal,2019-05-17
+193,Rayaan Kunda,Male,Sales,Executive,34558,New Delhi,Delhi,2019-07-21
+194,Jhalak Sane,Female,Human Resources,Manager,88938,Udaipur,Rajasthan,2017-08-07
+195,Jatin Goda,Male,Human Resources,Manager,82813,Thiruvananthapuram,Kerala,2017-06-10
+196,Ekapad Vala,Male,Human Resources,Executive,32063,Mysuru,Karnataka,2022-02-07
+197,Warinder Devi,Male,Business Intelligence,Analytics Manager,147553,Kolkata,West Bengal,2025-09-10
+198,Xavier Balay,Male,Business Intelligence,Senior Data Analyst,95870,Mangaluru,Karnataka,2023-03-06
+199,Mason Gala,Male,Marketing,Manager,89255,Kochi,Kerala,2025-09-17
+200,Yadavi Bedi,Female,Operations,Executive,47350,Jaipur,Rajasthan,2023-04-19
